@@ -1,0 +1,60 @@
+[
+  {
+    "program_id": "P1",
+    "program_name": "Java",
+    "projects": [
+      {
+        "project_id": "A",
+        "project_name": "File Handling",
+        "individuals": [
+          "rashi",
+          "arpita",
+          "jatin"
+        ],
+        "tasks": [
+          {
+            "task_id": "t1",
+            "assigned_to": "arpita",
+            "status": "pending"
+          },
+          {
+            "task_id": "t2",
+            "assigned_to": "rashi",
+            "status": "pending"
+          },
+          {
+            "task_id": "t3",
+            "assigned_to": "rashi",
+            "status": "pending"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "program_id": "P2",
+    "program_name": "Python",
+    "projects": [
+      {
+        "project_id": "a2",
+        "project_name": "oops",
+        "individuals": [
+          "himanshu",
+          "mohit"
+        ],
+        "tasks": [
+          {
+            "task_id": "t3",
+            "assigned_to": "himanshu",
+            "status": "pending"
+          },
+          {
+            "task_id": "t4",
+            "assigned_to": "mohit",
+            "status": "completed"
+          }
+        ]
+      }
+    ]
+  }
+]
